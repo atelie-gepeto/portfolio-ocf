@@ -426,6 +426,10 @@ h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.5vw,34px);lin
 }
 /* na tela, a mesma proporção a partir de 981 px */
 @media screen and (min-width:981px){.passos{grid-template-columns:1.6fr repeat(4,minmax(0,1fr))}}
+/* v5: SOS saiu; dois estudos, lado a lado, ocupando a largura toda */
+.estudos{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media (max-width:600px){.estudos{grid-template-columns:1fr}}
+@media print{.estudos{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 </style>
 </head>
 <body>
@@ -644,7 +648,6 @@ h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.5vw,34px);lin
   <div class="wrap">
     <h3 class="port-tit" style="margin-top:0">Alguns projetos de impacto feitos pelo Ateliê Gepeto</h3>
     <div class="estudos">
-      <a class="estudo" href="https://atelie-gepeto.github.io/estudo-sosma/" target="_blank" rel="noopener"><img src="img/cases/sosma.jpg" width="960" height="600" loading="lazy" alt="Abertura do estudo independente de presença digital para a SOS Mata Atlântica."><div><b>SOS Mata Atlântica&nbsp;↗</b><span class="tipo-est">Estudo independente:</span> plano de 90 dias de presença digital.</div></a>
       <a class="estudo" href="https://atelie-gepeto.github.io/portfolio-alianca/" target="_blank" rel="noopener"><img src="img/cases/alianca.jpg" width="960" height="600" loading="lazy" alt="Abertura do estudo da Tenda da Publicidade de Alimentos para a Aliança."><div><b>Aliança pela Alimentação Adequada e Saudável&nbsp;↗</b><span class="tipo-est">Estudo para candidatura:</span> tenda educativa para uma coalizão de causa.</div></a>
       <a class="estudo" href="https://atelie-gepeto.github.io/portfolio-meros/" target="_blank" rel="noopener"><img src="img/cases/meros.jpg" width="960" height="600" loading="lazy" alt="Abertura do estudo para o Meros do Brasil."><div><b>Meros do Brasil&nbsp;↗</b><span class="tipo-est">Estudo para candidatura:</span> mapa de públicos de um projeto de conservação.</div></a>
     </div>
